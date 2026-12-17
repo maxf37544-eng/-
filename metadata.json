@@ -1,0 +1,6 @@
+{
+  "name": "নোটবুক",
+  "description": "Smart offline Bengali personal suite with rich-text notes, contacts directory with identity details, scheduled reminders, and daily income/expense wallet tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
